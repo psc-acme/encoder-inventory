@@ -1,0 +1,41 @@
+{
+    "name": "psc-acme/encoder-inventory",
+    "description": "Package encoder-inventory for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\EncoderInventory\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "brick/date-time": "^0.7.1",
+        "doctrine/orm": "^3.0",
+        "symfony/string": "^7.0",
+        "illuminate/database": "^11.0",
+        "symfony/http-kernel": "^6.2",
+        "symfony/routing": "^7.0"
+    },
+    "require-dev": {
+        "vimeo/psalm": "^5.0",
+        "mockery/mockery": "^1.6"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
